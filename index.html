@@ -11,8 +11,21 @@
     <input type="number" id="size" name="size" value = "100">
     <input type="number" id="maxNumber" name="maxNumber" value = "10000">
     <input type="number" id="delay" name="delay" value = "250">
-    <button onclick="generate()">Generate</button>
-    <button onclick="selectionSort()">Sort</button>
+    <select name="algorithm" id="algorithm" >
+        <option value="noSort" selected>Select a sorting algorithm</option>
+        <option value="selection">Selection Sort</option>
+        <option value="insertion">Insertion Sort</option>
+    </select>
+    
+    <button onclick="generate()" id="generateButton">Generate</button>
+    <button id="sortButton">Sort</button>
+    
+    <span>time: <span id="time"></span></span>
+    
+    <div id="bar-section">
+
+    </div>
+
     <script src="script.js"></script>
 </body>
 </html>
